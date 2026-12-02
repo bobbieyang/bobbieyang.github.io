@@ -48,6 +48,8 @@ Summer 2022
 
 Federal Research Proposals
 ======
+* NSF Expeditions in Computing: Collaborative Research: NSF Expeditions: Trustworthy, Scalable, and Application-Driven Quantum Computing (Site PI), $725,273 ($15,000,000), 12/2026
+
 * NSF REU 2640166: Collaborative Research: REU Site: Next-Generation Computer Systems and IoT for Smart and Sustainable Engineering and Agriculture (Co-PI), $33,240 ($60,000), 07/2026
 
 * NSF Future CoRe 297455, Collaborative Research: FET: Scalable and Accelerated Quantum Circuit Simulator (PI). $204,738 ($600,000 total). February 2026.
